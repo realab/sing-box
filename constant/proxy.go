@@ -1,6 +1,7 @@
 package constant
 
 const (
+	TypeTap          = "tap"
 	TypeTun          = "tun"
 	TypeRedirect     = "redirect"
 	TypeTProxy       = "tproxy"
@@ -40,6 +41,8 @@ const (
 
 func ProxyDisplayName(proxyType string) string {
 	switch proxyType {
+	case TypeTap:
+		return "TAP"
 	case TypeTun:
 		return "TUN"
 	case TypeRedirect:
